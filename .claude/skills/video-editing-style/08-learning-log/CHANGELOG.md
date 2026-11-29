@@ -19,6 +19,8 @@ Newest first. Each entry says what was learned, where it was saved, and what is 
   - the file:// canvas-taint launch flags;
   - fixing a gate gap with a real beat.
 
+**Then, his note on cost:** "the video is good, but next time not will take that so much tokens because it will ruin my tokens." Saved as the "Token budget" rule in `05-clients/move-with-raghu/PROFILE.md` (reuse the worked examples, re-render only changed ranges, fewer image checks, one-pass fixes, heavy checks once, warn him before a big job).
+
 **Open:**
 - The low-mid share is 0.9 dB under the reference range (minor).
 - The follow card shows "move with raghu · 10K followers" and can be changed if he wants other text.

@@ -30,6 +30,14 @@ No style here is measured for challenge or comedy pacing. Every measured style i
   - straight strike lines;
   - fewer data-heavy cards.
 - **Channels:** Raqvine (facts, about 27K), Move with raghu (challenge and entertainment, about 10K), Instagram move with raghu (about 10K), as of Nov 2026.
+- **Token budget (2026-11-29).** The "How rare you are" reel filled about 90% of his 5-hour session bar and up to 25% of his weekly All-models bar (up to 32% of the Fable bar). His words: "the video is good, but next time not will take that so much tokens because it will ruin my tokens."
+  - Start from `worked-example-how-rare-you-are/` (or the back-to-facts one) and change it. Do not rewrite the compositor, the face tracker or the sound script from scratch.
+  - Re-render only the frame ranges that changed. Never re-render the whole video for a small fix.
+  - Look at as few images as the check needs: one contact sheet per round, and crops only for text or overlap problems.
+  - Make the plan once, ask only the open questions, and fix a round of his notes in one pass.
+  - Run the heavy checks (full earshot critique) once, at the end.
+  - Keep chat replies short.
+  - If a job will clearly be large, tell him first (one line, with a rough share of his bars) and let him pick what to cut.
 - **Style for fact and science topics (2026-11-29):**
   - He prefers the cinematic scientific look:
     - near-black space and his yellow as the only accent;
