@@ -12,6 +12,43 @@
 
 ---
 
+## 2026-11-29 (cloud session) · Move with Raghu "How rare you are", 40.95 s · delivered
+- **Made:**
+  - 3 clips joined, framed window layout B, his approved phrase lockups (2 lines at most, below the chin).
+  - About 19 s of his face and 22 s of full-screen science scenes, built in code:
+    - Earth forms from dust and cools into NASA's Blue Marble;
+    - the habitable zone, with "149.6 million km" counting up, Venus 464 °C and Mars −65 °C;
+    - an ancestor fan chart counting to 4,096 over 12 generations;
+    - the race to the egg;
+    - cell division DAY 1-4, then DAY 22 with a real heartbeat;
+    - one small Earth;
+    - a follow card.
+  - 92 real-recording cues. No BGM, no grade. −14.0 LUFS / −1.5 dBTP, 60 fps.
+  - Code (no media) is in `05-clients/move-with-raghu/worked-example-how-rare-you-are/`.
+- **Choice (quoted):** two plans were offered, cinematic scientific and Rubber Hose cartoon. He said: "I analyze the both video edit styles, but I like it this most ... Start the video editing and render final edit." He picked the cinematic one.
+- **Went wrong and fixed:**
+  - **The Haar face track jumped to his hand and chest** (chin read up to 1592 px), so the text sat too low. YuNet (`cv2.FaceDetectorYN`, opencv_zoo) on every frame fixed it, with a 9-frame median and a 7-frame mean. The on-screen chin now reads 1000-1130 px.
+  - **Generations 9-12 of a binary tree turned into TV-static bands.** It became a fan chart (rings of dots on straight spokes) with a look-ahead zoom: the mean over the next 11 samples of `min(1, 1030 / (ring radius × generation))`.
+  - **The Earth sphere went blurry on the ×2.5 push-in.** It is now drawn at its on-screen size, `d = min(900, 2R × ctx scale)`, not at its unscaled radius.
+  - **The Earth texture was blank in the browser render:** `getImageData` on a file:// image taints the canvas. The fix is to launch Chromium with `--allow-file-access-from-files --disable-web-security`.
+  - **"Inka nuvvu" touched "puttadaniki".** New line-spacing rule:
+    - +6 px after a script-only line;
+    - −14 px when either line has a big bold word;
+    - −2 px otherwise.
+  - **Script words crashed into the word before them** ("Sun kiperfect"). The Great Vibes left margin went from −.36 em to −.25 em.
+  - **Short words appeared only during the fade** ("lo", "tho"). They got display times 0.12-0.2 s earlier than spoken.
+  - **A stage label was missing in stills** because its fade used the scene's clock. It now uses the label's own time, so it is a pure function of t.
+  - **The gate flagged a 1.66 s event gap** in the tree scene. The fix was a real beat (a gold link joining each parent pair on "meet avvali", with a chime), not an edit to the gate.
+  - **The sub-bass was thin** (earshot sub share −21.1 dB). A deep boom went under the cut into space, a cine hit on "rare" and a boom on "dorakadu", the rumble went up 3 dB and the 55 Hz bus shelf went from +5 to +7 dB. The sub share is now −16.7 dB, in range.
+- **Gate at delivery:**
+  - 1 FAIL, B-roll 0 %. That is by design: the approved plan uses built science scenes instead of footage.
+  - MG 63 % of runtime, no event gaps, every insert has a sound, and the overlap check shows 0 of 177 frames.
+  - earshot full run: 21 of 23 metrics in range, realness 0.98, sync 85 %. "No music" comes from his no-BGM rule; low-mids are 0.9 dB under range (minor).
+- **Rule candidates** (promote when seen twice):
+  - use YuNet, never Haar, for any face-relative text;
+  - draw an exponential family tree as a fan chart, not a binary tree;
+  - draw canvas spheres and textures at their on-screen scale.
+
 ## 2026-11-28 (cloud session) · Move with Raghu "back to facts" channel update, 49.85 s · delivered
 - **Made:** 4 clips joined; layout B framed window; Tenglish phrase lockups (Montserrat Bold/Regular, one Great Vibes script word, one Cormorant Italic accent); M6 one-take UI graphics from his own screenshots (UNNAVA/POYAVA switch, comment list, 3 stat cards counting 10K / 27,296 / 10,106, two channel cards with a travelling arrow, community poll, follow card); 82 real-recording cues; no BGM, no grade; −14.0 LUFS / −1.5 dBTP; 60 fps.
 - **New:** text placed from the face track (lockup top ≥ the lowest chin of the phrase + 46 px), with an automatic overlap scan every 0.1 s that must read 0; lockups auto-fit a 1000 px column.

@@ -2,6 +2,27 @@
 
 Newest first. Each entry says what was learned, where it was saved, and what is still open. The edits themselves are logged in `shorts-editing-pro/LEARNING-LOG.md` (shorts) and `../edited videos by claude/README.md` (all deliveries, 25 so far). Add an entry here after every skill change (README section 7).
 
+## 2026-11-29 ("How rare you are" delivered): the cinematic scientific style chosen over Rubber Hose
+**The owner's words:** "I analyze the both video edit styles, but I like it this most ... Start the video editing and render final edit."
+
+**Saved:**
+- `05-clients/move-with-raghu/PROFILE.md`:
+  - his choice of style for fact and science topics;
+  - fonts, sound and grade lines filled in from his standing rules;
+  - a pointer to the new worked example.
+- `05-clients/move-with-raghu/worked-example-how-rare-you-are/`: the plan, caption script, compositor, face tracker, sound script and credits. Code only, no media.
+- `02-craft/shorts-editing-pro/LEARNING-LOG.md`, the edit entry:
+  - YuNet face tracking instead of Haar;
+  - the ancestor fan chart;
+  - the line-spacing rule;
+  - drawing spheres at on-screen scale;
+  - the file:// canvas-taint launch flags;
+  - fixing a gate gap with a real beat.
+
+**Open:**
+- The low-mid share is 0.9 dB under the reference range (minor).
+- The follow card shows "move with raghu · 10K followers" and can be changed if he wants other text.
+
 ## 2026-11-28 (storage): only trained skills stay in GitHub, no videos or frames
 **The owner's words:** "Save only trained skill for video editing ... don't save any videos or any frames bcz this is large storage ... keep it very important, 1 or 2 frames."
 

@@ -30,14 +30,29 @@ No style here is measured for challenge or comedy pacing. Every measured style i
   - straight strike lines;
   - fewer data-heavy cards.
 - **Channels:** Raqvine (facts, about 27K), Move with raghu (challenge and entertainment, about 10K), Instagram move with raghu (about 10K), as of Nov 2026.
+- **Style for fact and science topics (2026-11-29):**
+  - He prefers the cinematic scientific look:
+    - near-black space and his yellow as the only accent;
+    - built 3D-style science scenes with real textures (NASA Blue Marble);
+    - counters that use only verified numbers;
+    - his face for the feeling, full-screen graphics for the science.
+  - He chose it over a Rubber Hose cartoon plan. His words: "I analyze the both video edit styles, but I like it this most."
 
 ## To fill (one line each)
-- Fonts and caption look:
+- Fonts and caption look: the approved lockups above (Montserrat Bold/Regular, one Great Vibes script word, one Cormorant Italic accent, two lines at most, below the chin).
 - Cut rate and where retention beats fall (hook, stakes, mid-video reset, payoff):
-- Music and SFX rules; grade yes or no:
+- Music and SFX rules; grade yes or no: no BGM, no colour grade; real recorded SFX only, mastered to −14 LUFS / −1.5 dBTP.
 - Thumbnail rules (pair with `03-sound-type-assets/thumbnail-strategy/GUIDE.md`):
 - Never do:
 - Reference videos:
 
-## Worked example
-`worked-example-back-to-facts/`: the compositor, sound script, plan and approved frames of the "back to facts" update (49.85 s). Start from it for his next talking-head video.
+## Worked examples
+- `worked-example-back-to-facts/`: the compositor, sound script, plan and approved frames of the "back to facts" update (49.85 s). Start from it for his next talking-head video with UI graphics.
+- `worked-example-how-rare-you-are/`: the cinematic scientific reel (40.95 s), with these parts:
+  - YuNet face track;
+  - Earth and habitable-zone scene;
+  - ancestor fan chart;
+  - race and cell-division scenes;
+  - follow card.
+
+  Start from it for his next fact or science reel.
