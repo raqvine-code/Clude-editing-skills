@@ -25,14 +25,14 @@ Owner: Raghu (studio: RAQVINE; channel: Move with Raghu). Skills were first writ
 | `01-process/` | the gate before every edit, the master plan, the PLAN.md template |
 | `02-craft/` | how to build: method, motion graphics, text moves, hooks, long-form |
 | `03-sound-type-assets/` | SFX and music, fonts and subtitles, B-roll and PNG catalogs, thumbnails |
-| `04-styles/` | the style library (profiles P1-P21, other creators' measured styles) |
+| `04-styles/` | the style library (profiles P1-P22, other creators' measured styles) |
 | `05-clients/` | rules that belong to ONE client; never carry them to another |
 | `06-tools/` | watch a video and learn it, After Effects rebuild, save a lesson, index tool |
 | `07-edit-kit-reference/` | 41 open-source kit skills, text only; reach them through `02-craft/edit-kit-playbook` |
 | `08-learning-log/` | everything learned by date, the video 25 post-mortem |
 | `_archive/` | the original CLAUDE.md, old README, old index, long originals |
 
-`INDEX.md` lists all 38 skills with path, scope and use-when line.
+`INDEX.md` lists all 39 skills with path, scope and use-when line.
 
 ## Router: job, then read
 | Job | Read (after the Core 5) |
@@ -43,6 +43,7 @@ Owner: Raghu (studio: RAQVINE; channel: Move with Raghu). Skills were first writ
 | Talking head, aesthetic Instagram-editor look | `04-styles/aesthetic-pro-reel-edit-style/GUIDE.md` |
 | Talking head, caption-led editor-showcase look (type cards, pills, under-chin kinetic, script + sans; P17-P20) | `04-styles/editor-showcase-caption-edit-style/GUIDE.md` |
 | Gaming / facts video with neon-sunset titles (P21) | `04-styles/vice-neon-title-edit-style/GUIDE.md` |
+| Science / health explainer animation, or science inserts, in the paper-diorama look (P22) | `04-styles/meanwhilemayank-diorama-edit-style/GUIDE.md` |
 | Faceless voice-over reel (no camera footage) | `04-styles/faceless-explainer-reel-edit-style/GUIDE.md` |
 | Style from the 20 profiles (glass ad, noir red, podcast clip...) | `04-styles/README.md`, then `04-styles/pro-video-editing/GUIDE.md` |
 | Creator look (MrBeast, Hormozi, Johnny Harris, Iman Gadzhi, calm) | `04-styles/top-editor-styles/GUIDE.md` |
@@ -69,4 +70,5 @@ Owner: Raghu (studio: RAQVINE; channel: Move with Raghu). Skills were first writ
 - P16 and the M4 captions had not been seen by the client when this was written; video 25 was rejected before its rebuild.
 - Nothing here is measured for challenge or comedy pacing (the Move with Raghu format). See `05-clients/move-with-raghu/PROFILE.md`.
 - P17-P20 come from four short editor adverts (11-32 s), picture measured, sound inferred; no client has seen an edit built with them yet.
+- P22 comes from four reels of one creator, picture only (sound not studied); its helper library is render-tested with placeholder shapes, not yet used in a delivered video.
 - Clips, PNGs, reference videos, finished videos and most fonts are not in this zip; see `PATHS-AND-SETUP.md`.

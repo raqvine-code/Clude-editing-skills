@@ -1,0 +1,30 @@
+<!doctype html><meta charset="utf-8"><title>diorama.js demo sheet</title>
+<body style="margin:0;background:#111"><canvas id="c" width="1080" height="1152"></canvas>
+<script src="diorama.js"></script>
+<script>
+// One tile per helper, with placeholder props drawn in code. Real props are cut-out images (see GUIDE.md section 3).
+const D = DIO, out = document.getElementById('c').getContext('2d'), TW = 216, TH = 384, tiles = [];
+const model = (ctx, col = '#b5532a', x = 540, y = 900) => D.withShadow(ctx, c => { c.fillStyle = col; c.beginPath(); c.ellipse(x, y, 250, 190, -.2, 0, 7); c.fill(); c.fillStyle = '#b08d3c'; c.fillRect(x - 6, y + 180, 12, 150); c.beginPath(); c.ellipse(x, y + 340, 110, 26, 0, 0, 7); c.fill(); });
+const slipper = c => { c.fillStyle = '#d8d8e2'; D.rr(c, -34, -70, 30, 140, 14); c.fill(); D.rr(c, 6, -70, 30, 140, 14); c.fill(); };
+const A = c => { D.stage(c); model(c); }, B = c => { D.stage(c, { base: '#0d3c29', glow: '#1c6a4a', edge: '#050a06' }); model(c, '#e8b23a'); };
+const blob = col => { const k = document.createElement('canvas'); k.width = k.height = 520; const x = k.getContext('2d'); x.fillStyle = col; x.beginPath(); x.ellipse(260, 260, 240, 180, -.2, 0, 7); x.fill(); return k; };
+const NZ = D.noiseMap(520, 520, 4, 30), bA = blob('#b5532a'), bB = blob('#e6c26a');
+const add = (name, fn) => tiles.push([name, fn]);
+add('stage + overlay + headline', c => { D.stage(c); D.lightSweep(c, 2.2); const a = D.arrive(.25, 0); c.save(); c.translate(a.x, a.y); model(c); c.restore(); D.headline(c, 'ONLY', 'TIME', 1, { accent: '#c5f328' }); });
+add('flapCounter + crowd (mid run)', c => { D.stage(c, { base: '#b8662a', glow: '#e09a48' }); const v = D.flapCounter(c, 100, 420, .55, { to: 58000, dur: 1.8 }); D.crowd(c, slipper, 240 * v / 58000, { tilt: .5 }); D.headline(c, 'EVERY YEAR', '', 1); });
+add('crowd full, perspective', c => { D.stage(c, { base: '#6a2c3a', glow: '#b8662a' }); D.flapCounter(c, 100, 420, 3, { to: 58000 }); D.crowd(c, slipper, 240, { tilt: 1 }); });
+add('dive p=.25 (out)', c => D.dive(c, A, B, .25));
+add('dive p=.5 (bloom)', c => D.dive(c, A, B, .5));
+add('dive p=.8 (in)', c => D.dive(c, A, B, .8));
+add('tornWipe p=.45', c => D.tornWipe(c, A, B, .45));
+add('ringTunnel', c => D.ringTunnel(c, 1.3));
+add('pulses, rate ramp', c => { c.fillStyle = '#e9b7a8'; c.fillRect(0, 0, 1080, 1920); c.fillStyle = '#e8c56a'; c.fillRect(0, 1300, 1080, 620); const p = [[0, 900], [300, 880], [520, 960], [800, 900], [1080, 940]]; c.strokeStyle = '#d9a021'; c.lineWidth = 16; c.beginPath(); p.forEach((q, i) => c[i ? 'lineTo' : 'moveTo'](q[0], q[1])); c.stroke(); D.pulses(c, p, 4.6, { times: D.rampTimes(0, 5, 1, 5) }); });
+add('drawOnCircle + dim the rest', c => { D.stage(c); c.fillStyle = '#efe2bf'; c.fillRect(140, 500, 800, 1100); for (let i = 0; i < 20; i++) { const x = 250 + (i % 4) * 190, y = 640 + (i / 4 | 0) * 190, on = [1, 6, 11, 14].includes(i); c.globalAlpha = on ? 1 : .3; c.fillStyle = '#8a5a2c'; c.beginPath(); c.arc(x, y, 44, 0, 7); c.fill(); c.globalAlpha = 1; if (on) D.drawOnCircle(c, x, y, 70, 62, i === 14 ? .5 : 1, { seed: i }); } });
+add('dissolve p=.5', c => { D.stage(c); c.drawImage(D.dissolve(bA, bB, NZ, .5), 280, 640); });
+add('shed (flakes) mid', c => { D.stage(c, { base: '#3b6f79', glow: '#6fb0b5' }); c.strokeStyle = '#c9cdd2'; c.lineWidth = 34; c.lineCap = 'round'; c.beginPath(); c.moveTo(800, 400); c.lineTo(300, 1400); c.stroke(); const f = D.shed(c, .7, { a: [800, 400], b: [300, 1400] }); c.strokeStyle = '#8a3a12'; c.beginPath(); c.moveTo(800 - 500 * f, 400 + 1000 * f); c.lineTo(300, 1400); c.stroke(); D.shed(c, .7, { a: [800, 400], b: [300, 1400] }); });
+add('scannerReveal p=.55', c => { D.stage(c, { base: '#3a2140', glow: '#6a3a2c' }); const limb = col => k => { k.strokeStyle = col; k.lineWidth = 230; k.lineCap = 'round'; k.beginPath(); k.moveTo(420, 1500); k.lineTo(720, 500); k.stroke(); }; D.scannerReveal(c, limb('#6b3f28'), limb('#b83a3a'), [420, 1500], [720, 500], .55); });
+add('rope garland', c => { D.stage(c); const pts = D.rope([170, 760], [910, 700], .4); pts.forEach((p, i) => D.withShadow(c, k => { k.fillStyle = i % 2 ? '#f2c21c' : '#ef6a1a'; k.beginPath(); k.arc(p[0], p[1], 44, 0, 7); k.fill(); }, { blur: 14, dy: 10 })); });
+add('dayGrade night + spotlight', c => { D.stage(c, { base: '#cdb88f', glow: '#e4d3ae', edge: '#8a7a5c' }); model(c, '#8a5a3c'); D.dayGrade(c, .66); D.spotlight(c, 540, 900, 380, .5); });
+tiles.forEach(([name, fn], i) => { const k = document.createElement('canvas'); k.width = 1080; k.height = 1920; const c = k.getContext('2d'); fn(c); D.paperOverlay(c); out.drawImage(k, (i % 5) * TW, (i / 5 | 0) * TH, TW, TH); out.fillStyle = '#000a'; out.fillRect((i % 5) * TW, (i / 5 | 0) * TH, TW, 18); out.fillStyle = '#ff0'; out.font = '12px sans-serif'; out.fillText(name, (i % 5) * TW + 4, (i / 5 | 0) * TH + 13); });
+document.title = 'done ' + tiles.length;
+</script></body>

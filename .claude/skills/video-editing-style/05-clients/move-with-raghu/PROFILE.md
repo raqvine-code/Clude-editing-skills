@@ -46,6 +46,8 @@ No style here is measured for challenge or comedy pacing. Every measured style i
     - his face for the feeling, full-screen graphics for the science.
   - He chose it over a Rubber Hose cartoon plan. His words: "I analyze the both video edit styles, but I like it this most."
 
+- **Animation reference he sent (2026-11-29):** four @meanwhilemayank reels, studied for animation only. Saved as P22 `04-styles/meanwhilemayank-diorama-edit-style/`. In his own videos use it for the science inserts and keep his lockup typography; a fully faceless video is a different format, so ask first.
+
 ## To fill (one line each)
 - Fonts and caption look: the approved lockups above (Montserrat Bold/Regular, one Great Vibes script word, one Cormorant Italic accent, two lines at most, below the chin).
 - Cut rate and where retention beats fall (hook, stakes, mid-video reset, payoff):

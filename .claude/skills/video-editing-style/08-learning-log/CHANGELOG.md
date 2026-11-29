@@ -2,6 +2,21 @@
 
 Newest first. Each entry says what was learned, where it was saved, and what is still open. The edits themselves are logged in `shorts-editing-pro/LEARNING-LOG.md` (shorts) and `../edited videos by claude/README.md` (all deliveries, 25 so far). Add an entry here after every skill change (README section 7).
 
+## 2026-11-29 (new style P22): the @meanwhilemayank paper-diorama animation, from 4 reels
+**The owner's words:** "Learn the animation language of these 4 reels and build the ability to recreate those techniques professionally in my future videos." He asked for animation only, a very deep study, and a rebuild in code.
+
+**Found:** the four reels are not Rubber Hose and have no cartoon characters. They are a paper-diorama explainer look: semi-real cut-out props on a one-colour paper wall under a fixed notebook-page overlay, one object per sentence, mostly locked camera.
+
+**Saved:** `04-styles/meanwhilemayank-diorama-edit-style/`
+- `GUIDE.md`: the frame recipe, prop routes, camera numbers, 16 metaphor devices, 9 transitions, timing rules, story shape, build workflow, and how it fits his own rules.
+- `references/measurements.md`: numbers per reel, a beat list per reel, and the frame-study notes.
+- `tools/diorama.js`: 19 Canvas helpers (stage, overlay, split-flap counter, counting crowd, dive, torn wipe, ring tunnel, pulses, draw-on circle, dissolve, shed, scanner band, rope, day grade and more); `tools/demo.html` + `render_demo.js` re-check it; `measure.py`, `cam.py`, `sheet.py` are the analysis tools.
+- Registered as P22 in `04-styles/README.md`, `SKILL.md`, `README.md`; pointers in his client profile and in the Wan 3.0 skill.
+
+**Open:**
+- The Instagram page could not be opened from the cloud session (login wall), so only the four files he sent were studied.
+- Sound was not studied. The library is tested with placeholder shapes only; the still-image prompt formula is untested.
+
 ## 2026-11-29 ("How rare you are" delivered): the cinematic scientific style chosen over Rubber Hose
 **The owner's words:** "I analyze the both video edit styles, but I like it this most ... Start the video editing and render final edit."
 

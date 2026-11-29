@@ -27,6 +27,8 @@ Source: `source/SFERRO_Wan3_Animation_Styles_Guide.pdf` (8 pages, kept as upload
 | The 10-second, 5-shot scene and how to adapt it | `multi-shot.md` |
 | The 8 working rules for building prompts (three-part prompt, non-person subjects, final check) | `working-rules.md` |
 
+> **Related, not part of this guide:** the @meanwhilemayank reels the owner sent on 2026-11-29 are **not** Rubber Hose. They are a paper-diorama explainer look, built in code: `.claude/skills/video-editing-style/04-styles/meanwhilemayank-diorama-edit-style/GUIDE.md`.
+
 ## At a glance (read the style file before building a prompt)
 | # | Style | Era | Motion | Camera |
 |---|---|---|---|---|
