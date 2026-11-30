@@ -2,6 +2,12 @@
 
 Newest first. Each entry says what was learned, where it was saved, and what is still open. The edits themselves are logged in `shorts-editing-pro/LEARNING-LOG.md` (shorts) and `../edited videos by claude/README.md` (all deliveries, 25 so far). Add an entry here after every skill change (README section 7).
 
+## 2026-11-30 (P22 used for the owner): the window rule, a 3D globe and a prop that changes role
+- **Owner's words (Sun feedback):** the animation must stay inside his raw-video window, never full screen, and there should be more of it.
+- **Video 5 brief:** "Use my previously trained Mayank animation style (real images + 2D animation), combined with professional 3D animations where appropriate. Focus on premium, stunning motion design rather than adding unnecessary animations everywhere." First 0-2 s a stunning animation; only 2-4 s of the real China bench clip.
+- **Saved in** `04-styles/meanwhilemayank-diorama-edit-style/GUIDE.md` section 10: the window rule with its clip and punch numbers, captions below the chin inside the animation, the per-pixel 3D globe for place lines, a prop that changes role on the word (bench to seesaw), a short muted real clip frozen and closed by curtains.
+- **Open:** no owner verdict on video 5 yet.
+
 ## 2026-11-29 (new style P22): the @meanwhilemayank paper-diorama animation, from 4 reels
 **The owner's words:** "Learn the animation language of these 4 reels and build the ability to recreate those techniques professionally in my future videos." He asked for animation only, a very deep study, and a rebuild in code.
 

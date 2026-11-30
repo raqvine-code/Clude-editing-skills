@@ -142,6 +142,11 @@ This style is faceless. His rules say "his face first", "fewer data-heavy cards"
 - **Default**: use P22 for the **science inserts** between his face shots, as in "How rare you are", and keep his lockup typography.
 - A fully faceless P22 video is a different format from his usual one. If he asks for it, say so and let him choose (CLAUDE.md Rule 1.2).
 - Only verified numbers go on a counter, each with its source.
+- **The owner's window rule (2026-11-30, after the Sun video):** the animation plays INSIDE his raw-video window (the 1080x1348 picture at y 286, the same box his face uses), never full screen and never across the window's borders. Clip every layer to the window (`clip-path: inset(286px 0 286px 0)`) and put the cut punch (scale 1.07 to 1, blur 12 to 0 over 0.14 s) on an inner wrapper so nothing pokes out. He wants more animation than the Sun video had, balanced with his face (video 5: 23 s of animation, 16.7 s of face).
+- **Captions inside the animation** sit below the chin line his face uses (y 1515 for animation lockups, 1600 floor), one yellow accent word per lockup on the key nouns only.
+- **3D where it fits:** a per-pixel orthographic globe (equirect day map lit from one direction, city-lights map on the night side, ocean specular, rim and atmosphere glow) carries travel and place lines; pins, a dashed great-circle route and a plane cut-out ride on it. It reads as premium in the first 2 s.
+- **A prop can change what it is on the word:** in video 5 the park bench tipped into a seesaw (rotation about the pivot; the riders live in the pivot's space). Keep the object, change its role, and hide what the cut-outs lack (missing shoes) behind low scenery.
+- **A real clip can sit inside a diorama scene:** 2-4 s, muted, framed by the window, then frozen with a push and a flash, and closed by curtains on the overlay.
 
 ## 11. Check before delivery
 - [ ] One object per sentence; no scene with two ideas.
@@ -155,6 +160,6 @@ This style is faceless. His rules say "his face first", "fewer data-heavy cards"
 
 ## 12. Limits and honesty
 - Learned from four reels of one creator; picture only. Their tools are unknown. The fluid organic motion (garland, cloth, fingers curling, the snake) looks like image-to-video generation or hand-keyed puppets [inferred, not confirmed].
-- `tools/diorama.js` was render-tested with placeholder shapes, not with real props, and not yet in a delivered video.
+- `tools/diorama.js` was render-tested with placeholder shapes; the delivered Sun video and video 5 used their own copies of its moves (stage, prop shadows, torn wipe, light sweep, paper overlay).
 - The still-image prompt formula is untested.
 - Finger curls, cloth and animal motion are not covered by the library: plan them as pose swaps hidden by a 1-2 frame smear, or as generated clips.
