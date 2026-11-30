@@ -66,3 +66,9 @@ No style here is measured for challenge or comedy pacing. Every measured style i
   - follow card.
 
   Start from it for his next fact or science reel.
+
+## Feedback on "What if the Sun disappeared" (2026-11-30, owner's words: "this video is good, but I expected more animation")
+Two rules for his next animation edit. The owner's latest word beats the P22 file.
+1. **Animation lives inside his raw-video frame.** Do not add full-screen (1080x1920) animation. The animation replaces his talking-head picture inside the same window (1080x1484 at y 178 on black). The black bars above and below stay as they are, and nothing crosses the borders of his raw video. Captions follow the face-scene rules and sit in the same frame.
+2. **More animation.** More moving elements per scene and more of the runtime as animation than the Sun video (26.4 s of 44.9 s). He will send the images himself, and this time he will send one video for all the effort. Plan more props and more motion per sentence, and still obey "one object per sentence" through variety of motion, not clutter.
+- Status of the Sun video: kept as delivered. He said "Don't render again", so no re-render of it was done.
