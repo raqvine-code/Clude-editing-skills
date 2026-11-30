@@ -568,3 +568,18 @@
   - A camera change re-chains the framing of the next segment, so move those frames aside too.
 - **Delivered:** `edited videos by claude/25. Uncertainty Truth English/Uncertainty_Truth_EN_v2.mp4` (v1 in `v1-rejected/`) + `Naveen bro edits/English shorts/English short 5 (v2).mp4`.
 - **Rule candidates:** every list of 3+ becomes a ticking card; every "X is under control / is fixed" claim becomes a number or bar that fails on the turn; the hook's MC window returns as the loop.
+
+## 2026-11-30: "What if the Sun disappeared" (Move with Raghu, Telugu, 44.9 s), P22 paper diorama with the owner's 15 prop images
+- **Layout:** animation and face alternate on his beats (7 diorama scenes, 26.4 s; 7 face windows, 18.5 s). Face window 1080x1484 at y 178 on black. Captions are two-line rare-reel lockups (Montserrat / Great Vibes / Cormorant Italic), 46 px or more below the chin. The overlap check printed 0.
+- **Scenes:** the wall switch clicks the Sun off; a light path plus an 08:20 split-flap clock; the night globe as the Moon's lit face is swept dark; four planets on thread orbits that snap and fly off; the thermometer falls through 0, then a torn page to a rice plant that withers top-down; −100 °C flap readout, a dive into the sea, ice spreading from the edges, the globe freezing; the Sun clicks back on with a 5,000,000,000 counter.
+- **Fixes before the full render:**
+  - The frost layer was a copy of the whole thermometer, so it hid the mercury. Now it is a texture masked with `source-in` and drawn under the scale and the mercury.
+  - Dropped a "YEARS" label because it repeated his words.
+  - Lifted the plant clear of the caption.
+- **Word times:** chunked Whisper starts land 0.2–0.4 s early. Fix them against the waveform pause list before building any cue.
+- **Sound:** 115 cues from 54 real recordings: earshot recorded bank, the Openverse bank and Mixkit.
+  - Literal sounds: the switch, a gas burner for the Sun, twig snaps for the orbit threads, ice cracks, wind, sea and paper tears.
+  - Counter clatter rotates six tick and key recordings and follows the `E.count` speed curve.
+  - earshot's power-down was synthesised, so it was not used.
+- **Master:** the voice came in at −9 LUFS with 0 dBFS peaks, so it went through a two-pass linear loudnorm. Result: −14.0 LUFS, −2.9 dBTP.
+- **Render:** 2696 frames in 368 s (Playwright, 60 fps). Encoded h264 CRF 16 with bt709 tags.
