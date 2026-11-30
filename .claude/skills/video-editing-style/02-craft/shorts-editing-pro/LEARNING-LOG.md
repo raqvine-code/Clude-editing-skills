@@ -583,3 +583,28 @@
   - earshot's power-down was synthesised, so it was not used.
 - **Master:** the voice came in at −9 LUFS with 0 dBFS peaks, so it went through a two-pass linear loudnorm. Result: −14.0 LUFS, −2.9 dBTP.
 - **Render:** 2696 frames in 368 s (Playwright, 60 fps). Encoded h264 CRF 16 with bt709 tags.
+
+## 2026-11-30: video 5 "China dating bench" (Move with Raghu, Telugu, 39.8 s), P22 inside his window + a 3D globe
+- **Brief:** Mayank style (real images + 2D) with 3D where it fits; a stunning first 0-2 s; only 2-4 s of the real China bench clip, muted, no credit; animation stays inside his raw-video window (the owner's Sun feedback).
+- **Layout:** one 1080x1348 window at y 286 for face and animation alike; every layer clipped to it, the cut punch on an inner wrapper. 13 scenes: 23.1 s of animation, 16.7 s of face.
+- **Scenes:**
+  - Hook: a per-pixel 3D globe through parting clouds, an India pin, a suitcase drop, a plane on a dashed great-circle route to a China pin, then a dive into his face.
+  - The park bench drops, a pigeon lands, a leaf drifts.
+  - The bench tips into a seesaw: a boy sits and it dips; a girl sits and it rocks to level with a heart.
+  - 2.4 s of the real clip, frozen with a flash, then curtains close and reopen on his face.
+  - A phone scrolls, slides aside and goes dark; a torn page leads to the two of them talking with speech bubbles.
+  - A heartbeat with a red edge vignette on "aa feeling"; the globe returns with the plane; a yellow Follow pill clicks to a check on "chesko".
+- **Fixes before the render:**
+  - Shoes missing on the cut-outs: low hedges beside the pivot.
+  - Centre gap in the curtains: more overlap.
+  - Plane key: re-keyed by hue.
+  - A short lockup on "cheppu": the globe now starts at 36.52.
+- **Sound:**
+  - 79 cues from 62 real recordings (earshot recorded bank, Openverse, Mixkit, earlier sessions' banks); no file used more than 3 times.
+  - Literal sounds: jet pass, suitcase thud, wood and iron for the legs and pivot, footsteps, cloth sits, door creaks for the seesaw, curtain draws and rings, a phone toggle, a paper rip, bubble pops, heartbeats and a button click.
+  - Two fixes after a level check: the heartbeat lowered 3 dB to stay 6 dB under the voice, and the dusk scene's bed changed from birds (a fourth use) to crickets.
+- **Master:** the voice came in at −6.7 LUFS integrated, so it went through a two-pass linear loudnorm. Result: −13.9 LUFS, −4.3 dB peak.
+- **Render:** 2386 frames in 494 s; h264 CRF 16, bt709, AAC 320k.
+- **Rule candidates:**
+  - A prop changes its role on the word (bench to seesaw) rather than a new prop arriving.
+  - A real clip ends on a freeze with a push and a flash, then a designed transition (curtains) takes over.
