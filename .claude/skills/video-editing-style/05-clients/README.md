@@ -15,6 +15,7 @@ Why this folder exists: the skills were first written while editing for Tech Boy
 | `move-with-raghu/` | the owner's YouTube channel | `PROFILE.md` (stub: format known, rest to fill) |
 | `tech-boy-deepak/` | Tech Boy Deepak (reels and YouTube for Indian students) | `README.md`, `mistakes-to-avoid/` (his rejected moves) |
 | `naveen-bro/` | Naveen bro (Telugu and English shorts) | `README.md`, `CLIENT-BAR.md`, `mustard-red-caption-style/` |
+| `nava-chittoor/` | Nava Chittoor (Telugu news page) | `PROFILE.md` (template layout, logo intro and outro, Pragathi via Anu7) |
 
 ## What counts as client taste vs craft
 - Client taste: palette, font pairing, caption colours, whether music or a grade is allowed, what the client dislikes, delivery folder.

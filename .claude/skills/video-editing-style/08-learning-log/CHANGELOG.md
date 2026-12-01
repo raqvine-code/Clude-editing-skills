@@ -2,6 +2,12 @@
 
 Newest first. Each entry says what was learned, where it was saved, and what is still open. The edits themselves are logged in `shorts-editing-pro/LEARNING-LOG.md` (shorts) and `../edited videos by claude/README.md` (all deliveries, 25 so far). Add an entry here after every skill change (README section 7).
 
+## 2026-12-01 (new client): Nava Chittoor news edit
+- **Owner's words:** "Remove the background of logo ... background look like black ... motion graphics around 5 seconds with that logo ... use Pragathi ttf font", then "don't remove any background" (keep the blue badge), then "Keep only black background in logo, otherwise you add my template ... except intro and outro."
+- **Learned:** black is for the logo intro and outro only; the news section sits on the owner's maroon template. The badge stays: animate the logo in layers over a painted plate, then cross-fade to the untouched original. Pragathi is a legacy Anu font, so Unicode Telugu must be converted to Anu7 codes before rendering.
+- **Saved in** `05-clients/nava-chittoor/PROFILE.md`.
+- **Open:** no owner verdict on the final yet.
+
 ## 2026-11-30 (P22 used for the owner): the window rule, a 3D globe and a prop that changes role
 - **Owner's words (Sun feedback):** the animation must stay inside his raw-video window, never full screen, and there should be more of it.
 - **Video 5 brief:** "Use my previously trained Mayank animation style (real images + 2D animation), combined with professional 3D animations where appropriate. Focus on premium, stunning motion design rather than adding unnecessary animations everywhere." First 0-2 s a stunning animation; only 2-4 s of the real China bench clip.
