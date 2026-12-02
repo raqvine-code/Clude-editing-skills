@@ -1,0 +1,115 @@
+  0.000  -19.0 dB  ignite.wav                           sun on
+  1.199  -21.0 dB  slide_c82352e0.mp3                   switch in
+  1.925  -17.0 dB  cinematic-deep-boom_553.mp3          dark
+  1.990  -10.0 dB  switch.wav                           switch off
+  2.364  -24.0 dB  click_9afc5f8a.mp3                   last flicker
+  3.405  -21.0 dB  wh1.wav                              cut f1
+  4.039  -21.0 dB  impact_32897ef4.mp3                  punch eight
+  5.943  -21.0 dB  whoosh-1_2350.mp3                    cut light
+  6.440  -22.0 dB  paper_05745fd2.mp3                   globe in
+  6.480  -23.0 dB  paper_72fc49c9.mp3                   path draws
+  7.318  -27.0 dB  glass.wav                            pulse
+  7.320  -24.0 dB  tick.wav                             clock
+  7.618  -28.0 dB  glass.wav                            pulse
+  7.647  -26.5 dB  key_08d1ec33.mp3                     clock
+  7.697  -24.0 dB  click_bd1e7dfa.mp3                   clock
+  7.744  -26.5 dB  key_dcdf4cd9.mp3                     clock
+  7.790  -24.0 dB  click_3d1b91b5.mp3                   clock
+  7.836  -26.5 dB  key_4f1e1a44.mp3                     clock
+  7.882  -24.0 dB  tick.wav                             clock
+  7.918  -29.0 dB  glass.wav                            pulse
+  7.928  -26.5 dB  key_08d1ec33.mp3                     clock
+  7.976  -24.0 dB  click_bd1e7dfa.mp3                   clock
+  8.026  -26.5 dB  key_dcdf4cd9.mp3                     clock
+  8.080  -24.0 dB  click_3d1b91b5.mp3                   clock
+  8.138  -26.5 dB  key_4f1e1a44.mp3                     clock
+  8.202  -24.0 dB  tick.wav                             clock
+  8.218  -30.0 dB  glass.wav                            pulse
+  8.275  -26.5 dB  key_08d1ec33.mp3                     clock
+  8.361  -24.0 dB  click_bd1e7dfa.mp3                   clock
+  8.465  -26.5 dB  key_dcdf4cd9.mp3                     clock
+  8.518  -31.0 dB  glass.wav                            pulse
+  8.600  -24.0 dB  click_3d1b91b5.mp3                   clock
+  8.784  -26.5 dB  key_4f1e1a44.mp3                     clock
+  9.025  -15.0 dB  knock_4f353076.mp3                   clock lands
+  9.037  -24.0 dB  tick.wav                             clock
+  9.230  -20.0 dB  chime_1393c2be.mp3                   earth lit
+  9.883  -21.0 dB  whoosh_0984181c.mp3                  cut f2
+ 12.586  -18.0 dB  impact_6235e08a.mp3                  darkness
+ 13.542  -16.0 dB  lamp.wav                             night
+ 13.759  -21.0 dB  wh2.wav                              cut moon
+ 14.500  -23.0 dB  slide_854f9d33.mp3                   moon in
+ 15.321  -21.0 dB  whoosh-2_1492.mp3                    cut f3
+ 15.430  -21.0 dB  whoosh_99eb6767.mp3                  moon dark
+ 16.759  -21.0 dB  impact_32897ef4.mp3                  punch gravity
+ 18.322  -21.0 dB  whoosh_665f7731.mp3                  cut orbits
+ 18.744  -19.0 dB  cinematic-cine-hit_2901.mp3          snap hit
+ 18.830  -24.0 dB  pop_86a83b0f.mp3                     planet pop
+ 18.900  -25.0 dB  slide_7092906e.mp3                   rings
+ 18.935  -24.0 dB  pop_130a70f2.mp3                     planet pop
+ 19.030  -24.0 dB  pop_86a83b0f.mp3                     planet pop
+ 19.135  -24.0 dB  pop_130a70f2.mp3                     planet pop
+ 19.947  -16.0 dB  twig3.wav                            thread snap
+ 20.076  -14.0 dB  twig.wav                             thread snap
+ 20.148  -15.0 dB  twig2.wav                            thread snap
+ 20.166  -22.0 dB  whoosh_6583fa46.mp3                  fly off
+ 20.286  -17.0 dB  twig.wav                             thread snap
+ 21.205  -22.0 dB  wh1.wav                              fly off
+ 21.504  -22.0 dB  whoosh-cine_1491.mp3                 fly off
+ 21.759  -21.0 dB  whoosh-3_1714.mp3                    cut f4
+ 23.336  -21.0 dB  whoosh_96814a80.mp3                  cut cold
+ 23.359  -22.0 dB  impact_32897ef4.mp3                  punch week
+ 24.200  -27.0 dB  wind.wav                             cold wind bed
+ 24.220  -21.0 dB  slide_224c60fe.mp3                   thermo in
+ 24.670  -25.0 dB  slide_854f9d33.mp3                   mercury falls
+ 25.020  -22.0 dB  paper_72fc49c9.mp3                   0 line
+ 26.400  -26.0 dB  slide_854f9d33.mp3                   mercury falls 2
+ 27.249  -14.0 dB  rip.wav                              torn page
+ 27.700  -33.0 dB  wind.wav                             wind low bed
+ 28.030  -19.0 dB  rustle.wav                           wither
+ 28.400  -23.0 dB  leaves.wav                           wither 2
+ 28.566  -21.0 dB  whoosh_6583fa46.mp3                  cut f5
+ 29.359  -22.0 dB  impact_32897ef4.mp3                  punch year
+ 30.635  -21.0 dB  wh1.wav                              cut freeze
+ 30.680  -25.0 dB  gust.wav                             freeze wind bed
+ 30.712  -25.0 dB  crack2.wav                           frost
+ 30.820  -25.0 dB  key_08d1ec33.mp3                     readout
+ 31.147  -27.5 dB  click_bd1e7dfa.mp3                   readout
+ 31.193  -25.0 dB  key_dcdf4cd9.mp3                     readout
+ 31.243  -27.5 dB  click_3d1b91b5.mp3                   readout
+ 31.299  -25.0 dB  key_4f1e1a44.mp3                     readout
+ 31.366  -27.5 dB  tick.wav                             readout
+ 31.435  -15.0 dB  knock_bd05aa9c.mp3                   readout locks
+ 31.450  -25.0 dB  key_08d1ec33.mp3                     readout
+ 31.570  -27.5 dB  click_bd1e7dfa.mp3                   readout
+ 31.615  -17.0 dB  cinematic-deep-boom_553.mp3          -100 hit
+ 31.633  -18.0 dB  crackle.wav                          frost crack
+ 31.763  -25.0 dB  key_dcdf4cd9.mp3                     readout
+ 33.194  -16.0 dB  whoosh-cine_1491.mp3                 dive
+ 33.450  -21.0 dB  waves.wav                            ocean bed
+ 33.462  -19.0 dB  crack2.wav                           ice spreads
+ 34.091  -21.0 dB  crack3.wav                           ice spreads
+ 34.213  -19.0 dB  crackle.wav                          ice spreads
+ 34.229  -16.0 dB  rip.wav                              torn page 2
+ 34.651  -20.0 dB  crack3.wav                           globe freezes
+ 34.893  -21.0 dB  whoosh-1_2350.mp3                    cut f6
+ 38.496  -19.0 dB  impact_e904fb4d.mp3                  impossible
+ 38.616  -25.0 dB  whoosh_96814a80.mp3                  ayina release
+ 40.532  -25.0 dB  pop_6ff2d0e8.mp3                     tension
+ 40.983  -21.0 dB  whoosh_0984181c.mp3                  cut sunback
+ 41.560  -11.0 dB  switch.wav                           switch on
+ 41.820  -17.0 dB  ignite.wav                           sun relit
+ 42.130  -23.0 dB  slide_224c60fe.mp3                   counter in
+ 42.330  -24.0 dB  click_3d1b91b5.mp3                   counter
+ 42.656  -26.5 dB  key_4f1e1a44.mp3                     counter
+ 42.699  -24.0 dB  tick.wav                             counter
+ 42.746  -26.5 dB  key_08d1ec33.mp3                     counter
+ 42.798  -24.0 dB  click_bd1e7dfa.mp3                   counter
+ 42.859  -26.5 dB  key_dcdf4cd9.mp3                     counter
+ 42.937  -24.0 dB  click_3d1b91b5.mp3                   counter
+ 43.047  -26.5 dB  key_4f1e1a44.mp3                     counter
+ 43.223  -24.0 dB  tick.wav                             counter
+ 43.350  -24.0 dB  cinematic-drone-swell_678.mp3        safe swell
+ 43.372  -15.0 dB  knock_19380888.mp3                   counter locks
+ 43.410  -21.0 dB  chime_dd84c796.mp3                   counter ding
+ 44.259  -21.0 dB  wh2.wav                              cut f7

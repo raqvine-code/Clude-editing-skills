@@ -2,6 +2,10 @@
 
 Newest first. Each entry says what was learned, where it was saved, and what is still open. The edits themselves are logged in `shorts-editing-pro/LEARNING-LOG.md` (shorts) and `../edited videos by claude/README.md` (all deliveries, 25 so far). Add an entry here after every skill change (README section 7).
 
+## 2026-12-02 (handoff for new sessions)
+- **Owner's request:** keep this chat's data so a laptop session does not start from scratch.
+- **Saved:** `HANDOFF.md` (standing rules, clients, P22 memory); code-only worked examples for both Mayank edits in `05-clients/move-with-raghu/` and for Nava Chittoor in `05-clients/nava-chittoor/worked-example/`; `MAYANK-EDITS-NOTES.md`; `CHATGPT-IMAGE-WORKFLOW.md` in the P22 folder.
+
 ## 2026-12-01 (new client): Nava Chittoor news edit
 - **Owner's words:** "Remove the background of logo ... background look like black ... motion graphics around 5 seconds with that logo ... use Pragathi ttf font", then "don't remove any background" (keep the blue badge), then "Keep only black background in logo, otherwise you add my template ... except intro and outro."
 - **Learned:** black is for the logo intro and outro only; the news section sits on the owner's maroon template. The badge stays: animate the logo in layers over a painted plate, then cross-fade to the untouched original. Pragathi is a legacy Anu font, so Unicode Telugu must be converted to Anu7 codes before rendering.

@@ -2,6 +2,8 @@
 
 Regrouped from the original CLAUDE.md (kept word for word in `_archive/CLAUDE-original.md`). `README.md` is the router that says which file to read for which job.
 
+> **New session? Read `HANDOFF.md` first** (standing owner rules, client state, Mayank/Nava worked examples).
+
 ## The order of every edit
 1. **Know the client.** Load `05-clients/<client>/` (see `05-clients/README.md`). A client's taste never carries to another client. The owner's latest word beats every file here.
 2. **Read** the Core 5 from `README.md`, plus the one style skill and the router rows for the job. Say in one line which skills and which ONE style you are using.

@@ -1,0 +1,79 @@
+  0.000  -27.0 dB  gust.wav                             high wind bed
+  0.000  -17.0 dB  whoosh-cine_1491.mp3                 clouds part
+  0.856  -26.0 dB  whoosh_96814a80.mp3                  suitcase falls
+  1.000  -17.0 dB  pop_86a83b0f.mp3                     India pin
+  1.170  -29.0 dB  chime_dd84c796.mp3                   pin ripple
+  1.719  -19.0 dB  impact_32897ef4.mp3                  thud body
+  1.730  -11.0 dB  drop.wav                             suitcase thud
+  2.690  -25.0 dB  paper_72fc49c9.mp3                   route draws
+  2.736  -24.0 dB  cinematic-film-flash_3131.mp3        bloom
+  2.774  -15.0 dB  jet.wav                              jet pass
+  3.215  -17.0 dB  pop_130a70f2.mp3                     China pin
+  3.304  -15.0 dB  whoosh-cine_1491.mp3                 dive
+  3.360  -28.0 dB  chime_1393c2be.mp3                   pin ripple
+  4.566  -24.0 dB  impact_6235e08a.mp3                  punch China
+  5.105  -22.0 dB  wh1.wav                              cut park
+  5.150  -27.0 dB  birds.wav                            park bed
+  5.150  -24.0 dB  slide_7092906e.mp3                   tree, lamp in
+  5.250  -24.0 dB  leaves.wav                           bushes
+  5.403  -16.0 dB  wood-hit_2182.mp3                    bench wood
+  5.423  -11.0 dB  thud.wav                             bench lands
+  5.850  -27.0 dB  chime_2ac16342.mp3                   special glow
+  6.000  -28.0 dB  rustle.wav                           leaf
+  7.341  -17.0 dB  flutter.wav                          pigeon lands
+  8.568  -25.0 dB  click_bd1e7dfa.mp3                   peck
+  8.655  -27.0 dB  knock_bd05aa9c.mp3                   peck
+  8.993  -22.0 dB  whoosh-1_2350.mp3                    cut f2
+ 10.296  -21.0 dB  impact_e904fb4d.mp3                  punch dating
+ 10.733  -22.0 dB  whoosh_0984181c.mp3                  cut sit1
+ 11.250  -28.0 dB  birds.wav                            park bed
+ 11.301  -16.0 dB  flutter.wav                          pigeon off
+ 11.503  -17.0 dB  wood-hit_2182.mp3                    legs fall
+ 11.592  -21.0 dB  knock_19380888.mp3                   legs land
+ 11.760  -24.0 dB  slide_c82352e0.mp3                   pivot in
+ 11.961  -12.0 dB  clank.wav                            pivot clank
+ 12.020  -21.0 dB  steps.wav                            his steps
+ 12.763  -17.0 dB  cloth_c58f0d69.mp3                   sits
+ 13.675  -16.0 dB  creak.wav                            bench dips
+ 14.209  -22.0 dB  wh2.wav                              cut f3
+ 15.239  -24.0 dB  impact_32897ef4.mp3                  punch partner
+ 15.371  -22.0 dB  whoosh-2_1492.mp3                    cut sit2
+ 16.450  -28.0 dB  birds.wav                            park bed
+ 16.500  -21.0 dB  steps.wav                            her steps
+ 17.340  -17.0 dB  creak2.wav                           seesaw rocks
+ 17.345  -17.0 dB  cloth_6a6af723.mp3                   she sits
+ 17.922  -22.0 dB  whoosh_665f7731.mp3                  cut clip
+ 18.089  -18.0 dB  pop_784e2334.mp3                     heart
+ 18.160  -27.0 dB  chime_dd84c796.mp3                   heart shine
+ 18.450  -29.0 dB  roomtone_cb1a0293.mp3                outdoors bed
+ 20.019  -25.0 dB  cinematic-film-flash_3131.mp3        freeze flash
+ 20.365  -15.0 dB  shutter_3f09af36.mp3                 freeze
+ 21.070  -13.0 dB  curtain.wav                          curtains close
+ 21.434  -23.0 dB  paper_112e965c.mp3                   curtains meet
+ 21.490  -18.0 dB  rings.wav                            curtain rings
+ 22.070  -15.0 dB  swish.wav                            curtains open
+ 22.100  -21.0 dB  rings.wav                            rings open
+ 25.029  -22.0 dB  whoosh-3_1714.mp3                    cut phone
+ 25.144  -23.0 dB  knock_7f3dc6f7.mp3                   punch purpose
+ 26.120  -22.0 dB  slide_224c60fe.mp3                   phone in
+ 26.300  -20.0 dB  flick.wav                            scroll
+ 26.590  -18.0 dB  swipe.wav                            scroll 2
+ 26.910  -20.0 dB  slide_854f9d33.mp3                   phone aside
+ 27.209  -14.0 dB  rip.wav                              torn page
+ 27.342  -10.0 dB  off.wav                              screen off
+ 27.730  -29.0 dB  crickets.wav                         dusk bed
+ 29.302  -17.0 dB  pop_8a497b13.mp3                     bubble 1
+ 30.042  -17.0 dB  pop_6ff2d0e8.mp3                     bubble 2
+ 30.066  -22.0 dB  whoosh_6583fa46.mp3                  cut f5
+ 33.526  -25.0 dB  impact_6235e08a.mp3                  punch kurchunte
+ 33.939  -15.0 dB  cinematic-heartbeat_490.mp3          heartbeat
+ 34.641  -14.0 dB  heartbeat_b61439e8.mp3               heartbeat 2
+ 36.051  -22.0 dB  whoosh_99eb6767.mp3                  cut globe2
+ 36.470  -19.0 dB  pop_86a83b0f.mp3                     India pin
+ 36.650  -26.0 dB  paper_72fc49c9.mp3                   route
+ 36.784  -16.0 dB  jet.wav                              jet pass 2
+ 37.395  -19.0 dB  pop_130a70f2.mp3                     China pin
+ 38.555  -22.0 dB  wh1.wav                              cut f6
+ 38.629  -18.0 dB  pop_784e2334.mp3                     button pops
+ 39.191  -19.0 dB  click.wav                            click body
+ 39.205   -9.0 dB  btn.wav                              click
