@@ -531,3 +531,12 @@
   - A camera change re-chains the framing of the next segment, so move those frames aside too.
 - **Delivered:** `edited videos by claude/25. Uncertainty Truth English/Uncertainty_Truth_EN_v2.mp4` (v1 in `v1-rejected/`) + `Naveen bro edits/English shorts/English short 5 (v2).mp4`.
 - **Rule candidates:** every list of 3+ becomes a ticking card; every "X is under control / is fixed" claim becomes a number or bar that fails on the turn; the hook's MC window returns as the loop.
+
+### Feedback · 2026-12-07 · "Dangerous mindset" video rejected: AI image cuts, real footage, text icons, motion graphics
+- **The user's words:** "i rejected the dangerous mindset video and another thing a lot of ai images are cutting and add real footages like bahubali, dhoni. in that places and i don't like some text icons also motion graphics not good note these all points"
+- **Status:** rejected. The video has no folder or log entry in this repo, so its client, version and file path are not known yet.
+- **Points to fix on the next version:**
+  1. Many AI images are cut off at the frame edge. Each cut AI image is replaced with real footage at that spot. The user named Bahubali and Dhoni as examples. Film and broadcast clips need the owner's source and a rights check logged in the PRE-EDIT asset log before delivery.
+  2. Some text icons are not good.
+  3. The motion graphics are not good.
+- **Rule candidates:** every AI image sits fully inside the frame or is replaced; every real-footage insert has a source and a rights note; icons and motion graphics are checked against the approved frames before the full render.
